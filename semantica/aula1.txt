@@ -1,0 +1,74 @@
+Aula 1
+
+Desenvolvimento Front-end (App ou site hospedado)
+
+Material de apoio:
+https://github.com/professorjosedeassis/html5css3
+
+Passo 1: Preparaçao do ambiente de desenvolvimento 
+-Instalação o VScode: https://code.visualstudio.com
+-Instalação a extenção live server (Servidor Web Local)
+-Instalar Google Chrome 
+
+Passo 2: Sempre criar uma estrutura de pasta para organizar o projeto 
+Exemplos:
+ *icon (para amazenar incones)
+ *img (para amazenar imagens)
+
+Passo 3: Criar o wireframe (tamplate) do projeto antes de iniciar o projeto 
+ -Dica: Figma
+ Briefing (planejamento)
+ Figma (ferramenta de layout)
+
+----------------------------------------------------------------------------------------
+html (Hypertext Markup Language)
+Linguagem de marcação de texto 
+
+ <tag></tag> -> interpretação pelo navergador de internet
+ <!DOCTYPE html> e o que o navergador entende o tipo de HTML (evolução ou Versão)
+<head> cabeça do site 
+<body> conteudo do HTML
+
+Obrigatório uma página inicial chamada index.html
+
+Dica:  ! (no VScode gera um template do html5)
+
+<!--- --> Tag de comentario (não e processada pelo o navergador)
+
+Super Dica: Combinação de teclas <alt><shift><f>
+"Alinhamento automatico do codigo (indentação)
+Se o codigo ficar vermelho exite um erro de digitação (sintexe)
+----------------------------------------------------------------------------------------
+
+SEO (Técnicas para optimizar o site ou rank na primeira página) (colocar o site em primiero quando eu busco algo no Google)
+*Palavras chaves*
+
+1º Título do site 
+2º Descrição do site (máximo 150 caracteres)
+3º Níveis de subtitulos -- heading tags (h1, h2, h3, h4, h5 e h6)
+ -<h1> 1 por pagina 
+ -<h2> hierarquia
+   <h3>
+4º Parágrafo <p> - NUNCA deixar um texto sem Parágrafo 
+5º Tags semântica para organização do conteudo
+ <header>Cabeçalho</header> 
+ <nav>Menu</nav> (navegation)
+ <main>Contéudo principal (1 main por página)</main>
+ <section>Organização do contéudo</section>
+ <footer>Rodapé</footer> 
+
+------------------------------------------------------------------------------------
+Tags não semântica (usadas no layout)
+<div><div> --> (Container)
+<span><span> --> (exceção a regra de um layout)
+
+-----------------------------------------------------------------------------------
+Indetificação 
+id (#) --> usado uma unica vez
+class (.) --> reuso
+
+-----------------------------------------------------------------------------------
+Navegação na estrutura de pasta 
+./ --> (avançar um nível)
+../ --> (retroceder um nível)
+-----------------------------------------------------------------------------------
